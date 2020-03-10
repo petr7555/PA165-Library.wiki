@@ -4,7 +4,7 @@ Create an information system for a public library. The system should keep track 
 
 # Use Case Diagram
 
-![Library](uploads/35cba7ba38d994331fe382806ba7642f/Library.png)
+![use case diagram](Library.png)
 
 # Class Diagram
-![Library_-_class_diagram](uploads/8e9792e7f226f11ef5fa9828b3425b70/Library_-_class_diagram.png)
+![class diagram](Library - class diagram3.png)
