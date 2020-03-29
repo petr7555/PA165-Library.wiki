@@ -4,8 +4,8 @@ Create an information system for a public library. The system should keep track 
 
 # Use Case Diagram
 
-![use case diagram](https://github.com/petr7555/PA165-Library/blob/master/usecase_diagram.png)
+![use case diagram](https://github.com/petr7555/PA165-Library/blob/master/docs/usecase_diagram.png)
 
 # Class Diagram
 
-![class diagram](https://github.com/petr7555/PA165-Library/blob/master/class_diagram.png)
+![class diagram](https://github.com/petr7555/PA165-Library/blob/master/docs/class_diagram.png)
