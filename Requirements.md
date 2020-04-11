@@ -3,6 +3,7 @@
 * every team member should work with different entities on different parts of the project; one creates implementation, second one creates tests
 * use pull requests
 * must be able to be built using `mvn clean install`
+* each member of the team must implement (mostly independently) part of user interface, both controller and view
 
 # 1st milestone
 * create a Github project an repo
@@ -32,7 +33,7 @@
 * facade layer drives transactions - add @Transactional here
 * should have following modules:
   * DAO layer - `library-persistence`
-  * service layer and facade layer implementation - `library-service`¨
+  * service layer and facade layer implementation - `library-service`
   * API layer - DTOs and facade interfaces - `library-api`
 * service layer will use DAO layer
 * facade layer will use service layer - don't know what this means
@@ -40,4 +41,39 @@
 * one simple unit test per method on facade layer - happy scenario
 * extensive unit tests for the service layer (particularly for 2 non-trivial functions)
 * all tests of service layer must use mock DAO objects
+
+# 3rd milestone
+* be able to start web application from command line easily
+* the web application must be available on http://localhost:8080/pa165
+* application should use in-memory database (data may be reset on restart)
+* React frontend
+* UI should allow to carry out all business functions of the system
+* fill in all the necessary data automatically - data.sql
+* use validations on user interface
+* FE uses REST layer
+* the web interface layer may reside in separate maven module - `library-ui`
+* have a basic REST interface - only what is required for UI
+* must be accessible at http://localhost:8080/pa165/rest
+* does not need to be secured
+* include a README file with instructions on how to test the REST interface (e.g. CURL commands for command line)
+* 2 roles in the system (differences in user interface or in capabilities) - USER, ADMIN
+* login form (not HTTP Basic) - Spring login form
+* passwords should not be saved in the database in the open form
+
+# Final requirements
+* team leader will sign up for the defense in the IS for the time slot where his assigned seminar tutor will be present
+* all team members must be present
+* come 15 minutes in advance and make sure you set up all HW and SW to be ready to present your application on time
+* fix all mistakes and bugs in your project (72 hours before start of your defense)
+* be prepared to show some portions of your source code
+* refine the GUI so that the presented application looks good
+* casual dress code
+* prepare slides and present your project to the committee
+* prepare answers to possible questions that your seminar tutor *might* send you in advance (latest 24 hours before defense)
+* time limit for the defense is 15 minutes (strict): presentation - 7 minutes, live demo - 2 minutes
+* presentation should cover:
+  * business logic (what is it for and what does it do)
+  * technologies used
+  * team cooperation (who did what)
+  * your feedback (what you liked and what you didn't in PA165, any content you think PA165 should cover)
 
