@@ -9,3 +9,7 @@ Create an information system for a public library. The system should keep track 
 # Class Diagram
 
 ![class diagram](https://github.com/petr7555/PA165-Library/blob/master/docs/class_diagram.png)
+
+# Module Dependencies
+
+![module dependencies](https://github.com/petr7555/PA165-Library/blob/master/docs/module_dep_diagram.png)
