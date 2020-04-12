@@ -4,6 +4,7 @@
 * use pull requests
 * must be able to be built using `mvn clean install`
 * each member of the team must implement (mostly independently) part of user interface, both controller and view
+* use logger extensively
 
 # 1st milestone
 * ~~create a Github project and repository~~ 
