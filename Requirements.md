@@ -49,7 +49,7 @@
 * application should use in-memory database (data may be reset on restart)
 * ~~React frontend~~
 * UI should allow to carry out all business functions of the system
-* fill in all the necessary data automatically - data.sql
+* fill in all the necessary data automatically - DataConfiguration class
 * use validations on user interface
 * FE uses REST layer
 * ~~the web interface layer may reside in separate maven module~~ - `library-ui`
