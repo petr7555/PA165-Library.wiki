@@ -59,7 +59,7 @@
 * include a README file with instructions on how to test the REST interface (e.g. CURL commands for command line)
 * 2 roles in the system (differences in user interface or in capabilities) - USER, ADMIN
 * login form (not HTTP Basic) - Spring login form
-* passwords should not be saved in the database in the open form
+* ~~passwords should not be saved in the database in the open form~~
 
 # Final requirements
 * team leader will sign up for the defense in the IS for the time slot where his assigned seminar tutor will be present
