@@ -11,6 +11,7 @@ A person can borrow multiple books in a single loan.
 # Class Diagram
 
 ![class diagram](https://github.com/petr7555/PA165-Library/blob/master/docs/class_diagram.png)
+![class diagram](https://github.com/petr7555/PA165-Library/blob/master/docs/class_diagram.png)
 
 # Module Dependencies
 
