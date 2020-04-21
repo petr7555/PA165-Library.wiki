@@ -15,9 +15,9 @@
   * ~~use case diagram~~
   * ~~class diagram for entity classes and associations between entities~~
 * ~~create 4 entity classes - Book, SingleLoan, Loan, User~~
-* create a DAO layer interface, e.i. repositories
-* create proper javadoc for DAO layer interface.
-* create the JPA implementation of the DAO classes (CRUD operations) - this is not required for us as we use powerful repository interfaces
+* ~~create a DAO layer interface, e.i. repositories~~
+* ~~create proper javadoc for DAO layer interface.~~
+* ~~create the JPA implementation of the DAO classes (CRUD operations) - this is not required since I use "powerful" repository interfaces~~
 * create tests for DAO classes (use in-memory database) - H2 database, same as for production
 * correct implementation of equals and hash code
 
