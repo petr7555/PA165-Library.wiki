@@ -24,14 +24,14 @@
 # 2nd milestone
 * add facade layer interfaces 
   * Everything that should happen in the system must be available through these interfaces (create entities, deleting them etc), e.i. contains business logic.
-  * at least 2 non-trivial business functions on service Layer
-* add facade layer implementations
-* all the classes must be wired via dependency injection; your service objects should obtain an instance of the EntityManager that way
-* facade interfaces reference DTOs
-* create DTOs
-* service interfaces reference entities
-* use Dozer for mapping on facade layer
-* facade layer drives transactions - add @Transactional here
+  * at least 2 non-trivial business functions on service Layer - is "find single loans for book id" non-trivial?
+* ~~add facade layer implementations~~
+* ~~all the classes must be wired via dependency injection; your service objects should obtain an instance of the EntityManager that way - in my case of Repository~~
+* ~~facade interfaces reference DTOs~~
+* ~~create DTOs~~
+* ~~service interfaces reference entities - no need to add interface~~
+* ~~use Dozer for mapping on facade layer~~
+* ~~facade layer drives transactions - add @Transactional here~~
 * should have following modules:
   * ~~DAO layer - `library-persistence`~~
   * ~~service layer and facade layer implementation - `library-service`~~
@@ -41,7 +41,7 @@
 * DataAccessException is thrown in case of any exception on a the DAO layer
 * one simple unit test per method on facade layer - happy scenario
 * extensive unit tests for the service layer (particularly for 2 non-trivial functions)
-* all tests of service layer must use mock DAO objects
+* all tests of service layer must use mock Repository objects - @Mock and @InjectMocks
 
 # 3rd milestone
 * ~~be able to start web application from command line easily~~ - FE: from folder `library-ui` run `npm start`, BE: from folder `library-rest` run `mvn spring-boot:run`
@@ -53,8 +53,8 @@
 * use validations on user interface
 * FE uses REST layer
 * ~~the web interface layer may reside in separate maven module~~ - `library-ui`
-* have a basic REST interface - only what is required for UI
-* must be accessible at http://localhost:8080/pa165/rest
+* ~~have a basic REST interface - only what is required for UI~~
+* ~~must be accessible at http://localhost:8080/pa165/rest~~
 * does not need to be secured
 * include a README file with instructions on how to test the REST interface (e.g. CURL commands for command line)
 * 2 roles in the system (differences in user interface or in capabilities) - USER, ADMIN
