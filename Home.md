@@ -6,7 +6,7 @@ A person can borrow multiple books in a single loan.
 
 # Use Case Diagram
 
-![use case diagram](https://github.com/petr7555/PA165-Library/blob/master/docs/usecase_diagram.png)
+![use case diagram](https://github.com/petr7555/PA165-Library/blob/master/docs/use_case_diagram.png)
 
 # Class Diagram
 
