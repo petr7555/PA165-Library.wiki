@@ -42,6 +42,7 @@
 * one simple unit test per method on facade layer - happy scenario
 * extensive unit tests for the service layer (particularly for 2 non-trivial functions)
 * all tests of service layer must use mock Repository objects - @Mock and @InjectMocks
+* test endpoints and prevent infinite recursion
 
 # 3rd milestone
 * ~~be able to start web application from command line easily~~ - FE: from folder `library-ui` run `npm start`, BE: from folder `library-rest` run `mvn spring-boot:run`
