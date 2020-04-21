@@ -1,9 +1,9 @@
 # General
 * in every class there will  be javadoc @author with the name of the class author - (check at the end)
-* every team member should work with different entities on different parts of the project; one creates implementation, second one creates tests
-* use pull requests
+* ~~every team member should work with different entities on different parts of the project; one creates implementation, second one creates tests~~
+* ~~use pull requests~~
 * must be able to be built using `mvn clean install`
-* each member of the team must implement (mostly independently) part of user interface, both controller and view
+* ~~each member of the team must implement (mostly independently) part of user interface, both controller and view~~
 * use logger extensively
 
 # 1st milestone
