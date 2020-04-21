@@ -1,7 +1,7 @@
 # Project description
 
 This is an information system for a public library. 
-The system should keeps track of book collections in library departments, library members as well as individual loaned items of every member. The system is capable of providing information about all the members and books, what a member borrowed and when, who borrowed a certain book and what condition they returned the book in.
+The system keeps track of books in library, library members as well as individual loaned items of every member. The system is capable of providing information about all the members and books, what a member borrowed and when, who borrowed a certain book and what condition they returned the book in.
 A person can borrow multiple books in a single loan.
 
 # Use Case Diagram
