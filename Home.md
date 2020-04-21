@@ -4,6 +4,8 @@ This is an information system for a public library.
 The system keeps track of books in library, library members as well as individual loaned items of every member. The system is capable of providing information about all the members and books, what a member borrowed and when, who borrowed a certain book and what condition they returned the book in.
 A person can borrow multiple books in a single loan.
 
+[Figma UI mock](https://www.figma.com/file/hXAOQkHxnm9sP5yIbaoIRQ/Library?node-id=0%3A1)
+
 # Use Case Diagram
 
 ![use case diagram](https://github.com/petr7555/PA165-Library/blob/master/docs/use_case_diagram.png)
@@ -15,5 +17,3 @@ A person can borrow multiple books in a single loan.
 # Module Dependencies
 
 ![module dependencies](https://github.com/petr7555/PA165-Library/blob/master/docs/module_dep_diagram.png)
-
-[Figma UI mock](https://www.figma.com/file/hXAOQkHxnm9sP5yIbaoIRQ/Library?node-id=0%3A1)
