@@ -15,3 +15,5 @@ A person can borrow multiple books in a single loan.
 # Module Dependencies
 
 ![module dependencies](https://github.com/petr7555/PA165-Library/blob/master/docs/module_dep_diagram.png)
+
+[Figma UI mock](https://www.figma.com/file/hXAOQkHxnm9sP5yIbaoIRQ/Library?node-id=0%3A1)
