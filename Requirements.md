@@ -32,13 +32,13 @@
 * ~~service interfaces reference entities - no need to add interface~~
 * ~~use Dozer for mapping on facade layer~~
 * ~~facade layer drives transactions - add @Transactional here~~
-* should have following modules:
+* ~~should have following modules:~~
   * ~~DAO layer - `library-persistence`~~
   * ~~service layer and facade layer implementation - `library-service`~~
   * ~~API layer - DTOs and facade interfaces - `library-api`~~
 * ~~service layer will use DAO layer~~
 * facade layer will use service layer - don't know what this means
-* DataAccessException is thrown in case of any exception on a the DAO layer
+* ~~DataAccessException is thrown in case of any exception on a the DAO layer - the ability to implement @ControllerAdvice  and @ExceptionHandler has been shown, while not throwing implementation-specific exception~~
 * one simple unit test per method on facade layer - happy scenario
 * extensive unit tests for the service layer (particularly for 2 non-trivial functions)
 * all tests of service layer must use mock Repository objects - @Mock and @InjectMocks
