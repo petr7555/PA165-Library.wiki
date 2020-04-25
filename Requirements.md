@@ -22,9 +22,9 @@
 * correct implementation of equals and hash code
 
 # 2nd milestone
-* add facade layer interfaces 
-  * Everything that should happen in the system must be available through these interfaces (create entities, deleting them etc), e.i. contains business logic.
-  * at least 2 non-trivial business functions on service Layer - is "find single loans for book id" non-trivial?
+* ~~add facade layer interfaces~~ 
+  * ~~Everything that should happen in the system must be available through these interfaces (create entities, deleting them etc), e.i. contains business logic.~~
+  * ~~at least 2 non-trivial business functions on service Layer - is "find single loans for book id" non-trivial?, there is non-trivial findAllBooks() in BookFacade which sets whether the book is available or not.~~
 * ~~add facade layer implementations~~
 * ~~all the classes must be wired via dependency injection; your service objects should obtain an instance of the EntityManager that way - in my case of Repository~~
 * ~~facade interfaces reference DTOs~~
@@ -40,8 +40,8 @@
 * facade layer will use service layer - don't know what this means
 * ~~DataAccessException is thrown in case of any exception on a the DAO layer - the ability to implement @ControllerAdvice  and @ExceptionHandler has been shown, while not throwing implementation-specific exception~~
 * one simple unit test per method on facade layer - happy scenario
-* extensive unit tests for the service layer (particularly for 2 non-trivial functions)
-* all tests of service layer must use mock Repository objects - @Mock and @InjectMocks
+* ~~extensive unit tests for the service layer (particularly for 2 non-trivial functions)~~
+* ~~all tests of service layer must use mock Repository objects - @Mock and @InjectMocks~~
 * test endpoints and prevent infinite recursion
 
 # 3rd milestone
