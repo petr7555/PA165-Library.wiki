@@ -18,7 +18,7 @@
 * ~~create a DAO layer interface, e.i. repositories~~
 * ~~create proper javadoc for DAO layer interface.~~
 * ~~create the JPA implementation of the DAO classes (CRUD operations) - this is not required since I use "powerful" repository interfaces~~
-* create tests for DAO classes (use in-memory database) - H2 database, same as for production
+* ~~create tests for DAO classes (use in-memory database) - H2 database, same as for production~~
 * correct implementation of equals and hash code
 
 # 2nd milestone
@@ -39,7 +39,7 @@
 * ~~service layer will use DAO layer~~
 * facade layer will use service layer - don't know what this means
 * ~~DataAccessException is thrown in case of any exception on a the DAO layer - the ability to implement @ControllerAdvice  and @ExceptionHandler has been shown, while not throwing implementation-specific exception~~
-* one simple unit test per method on facade layer - happy scenario
+* ~~one simple unit test per method on facade layer - happy scenario~~
 * ~~extensive unit tests for the service layer (particularly for 2 non-trivial functions)~~
 * ~~all tests of service layer must use mock Repository objects - @Mock and @InjectMocks~~
 * test endpoints and prevent infinite recursion
