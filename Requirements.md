@@ -45,7 +45,8 @@
 * ~~test endpoints and prevent infinite recursion~~
 
 # 3rd milestone
-* ~~be able to start web application from command line easily~~ - from root folder run `mvn clean install`, from folder `library-rest` run `mvn spring-boot:run`
+* ~~be able to start web application from command line easily~~ - run `npm build` in `library-rest/src/main/webapp/WEB-INF/view/react`, then copy `build` folder to
+`library-rest/src/main/resources`, then fom folder `library-rest` run `mvn spring-boot:run`
 * ~~the web application must be available on http://localhost:8080/pa165~~
 * application should use in-memory database (data may be reset on restart)
 * ~~React frontend~~
