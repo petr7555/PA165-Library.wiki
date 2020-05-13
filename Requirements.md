@@ -42,24 +42,24 @@
 * ~~one simple unit test per method on facade layer - happy scenario~~
 * ~~extensive unit tests for the service layer (particularly for 2 non-trivial functions)~~
 * ~~all tests of service layer must use mock Repository objects - @Mock and @InjectMocks~~
-* test endpoints and prevent infinite recursion
+* ~~test endpoints and prevent infinite recursion~~
 
 # 3rd milestone
-* ~~be able to start web application from command line easily~~ - FE: from folder `library-ui` run `npm start`, BE: from folder `library-rest` run `mvn spring-boot:run`
-* the web application must be available on http://localhost:8080/pa165 - it won't, how can we run both FE and BE on the same port?
+* ~~be able to start web application from command line easily~~ - from root folder run `mvn clean install`, from folder `library-rest` run `mvn spring-boot:run`
+* ~~the web application must be available on http://localhost:8080/pa165~~
 * application should use in-memory database (data may be reset on restart)
 * ~~React frontend~~
-* UI should allow to carry out all business functions of the system
+* ~~UI should allow to carry out all business functions of the system~~
 * fill in all the necessary data automatically - DataConfiguration class
-* use validations on user interface
-* FE uses REST layer
-* ~~the web interface layer may reside in separate maven module~~ - `library-ui`
+* ~~use validations on user interface~~
+* ~~FE uses REST layer~~
+* ~~the web interface layer may reside in separate maven module~~ - it is in `library-rest/src/main/webapp/WEB-INF/view/react`
 * ~~have a basic REST interface - only what is required for UI~~
 * ~~must be accessible at http://localhost:8080/pa165/rest~~
-* does not need to be secured
+* ~~does not need to be secured~~ - it is
 * ~~include a README file with instructions on how to test the REST interface (e.g. CURL commands for command line)~~
-* 2 roles in the system (differences in user interface or in capabilities) - USER, ADMIN
-* login form (not HTTP Basic) - Spring login form
+* ~~2 roles in the system (differences in user interface or in capabilities)~~ - USER, ADMIN
+* ~~login form (not HTTP Basic)~~ - Spring login form
 * ~~passwords should not be saved in the database in the open form~~
 
 # Final requirements
