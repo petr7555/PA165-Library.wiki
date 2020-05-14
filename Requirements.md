@@ -2,9 +2,9 @@
 * ~~in every class there will  be javadoc @author with the name of the class author~~
 * ~~every team member should work with different entities on different parts of the project; one creates implementation, second one creates tests~~
 * ~~use pull requests~~
-* must be able to be built using `mvn clean install`
+* ~~must be able to be built using `mvn clean install`~~
 * ~~each member of the team must implement (mostly independently) part of user interface, both controller and view~~
-* use logger extensively
+* ~~use logger extensively~~
 
 # 1st milestone
 * ~~create a Github project and repository~~ 
@@ -19,7 +19,7 @@
 * ~~create proper javadoc for DAO layer interface.~~
 * ~~create the JPA implementation of the DAO classes (CRUD operations) - this is not required since I use "powerful" repository interfaces~~
 * ~~create tests for DAO classes (use in-memory database) - H2 database, same as for production~~
-* correct implementation of equals and hash code
+* ~~correct implementation of equals and hash code~~
 
 # 2nd milestone
 * ~~add facade layer interfaces~~ 
