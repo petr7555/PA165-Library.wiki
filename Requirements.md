@@ -45,16 +45,15 @@
 * ~~test endpoints and prevent infinite recursion~~
 
 # 3rd milestone
-* ~~be able to start web application from command line easily~~ - run `npm build` in `library-rest/src/main/webapp/WEB-INF/view/react`, then copy `build` folder to
-`library-rest/src/main/resources`, then fom folder `library-rest` run `mvn spring-boot:run`
+* ~~be able to start web application from command line easily - run `mvn clean install` in project root folder~~
 * ~~the web application must be available on http://localhost:8080/pa165~~
-* application should use in-memory database (data may be reset on restart)
+* ~~application should use in-memory database (data may be reset on restart)~~
 * ~~React frontend~~
 * ~~UI should allow to carry out all business functions of the system~~
-* fill in all the necessary data automatically - DataConfiguration class
+* ~~fill in all the necessary data automatically - DataConfiguration class~~
 * ~~use validations on user interface~~
 * ~~FE uses REST layer~~
-* ~~the web interface layer may reside in separate maven module~~ - it is in `library-rest/src/main/webapp/WEB-INF/view/react`
+* ~~the web interface layer may reside in separate maven module - it is in `library-rest/src/main/react`~~
 * ~~have a basic REST interface - only what is required for UI~~
 * ~~must be accessible at http://localhost:8080/pa165/rest~~
 * ~~does not need to be secured~~ - it is
