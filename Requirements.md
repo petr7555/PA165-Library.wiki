@@ -37,7 +37,7 @@
   * ~~service layer and facade layer implementation - `library-service`~~
   * ~~API layer - DTOs and facade interfaces - `library-api`~~
 * ~~service layer will use DAO layer~~
-* facade layer will use service layer - don't know what this means
+* ~~facade layer will use service layer~~ - don't know what this means
 * ~~DataAccessException is thrown in case of any exception on a the DAO layer - the ability to implement @ControllerAdvice  and @ExceptionHandler has been shown, while not throwing implementation-specific exception~~
 * ~~one simple unit test per method on facade layer - happy scenario~~
 * ~~extensive unit tests for the service layer (particularly for 2 non-trivial functions)~~
