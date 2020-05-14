@@ -58,8 +58,8 @@
 * ~~must be accessible at http://localhost:8080/pa165/rest~~
 * ~~does not need to be secured~~ - it is
 * ~~include a README file with instructions on how to test the REST interface (e.g. CURL commands for command line)~~
-* ~~2 roles in the system (differences in user interface or in capabilities)~~ - USER, ADMIN
-* ~~login form (not HTTP Basic)~~ - Spring login form
+* ~~2 roles in the system (differences in user interface or in capabilities) - USER, ADMIN)~~
+* ~~login form (not HTTP Basic - Spring login form)~~
 * ~~passwords should not be saved in the database in the open form~~
 
 # Final requirements
