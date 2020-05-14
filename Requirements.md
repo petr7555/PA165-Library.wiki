@@ -1,5 +1,5 @@
 # General
-* in every class there will  be javadoc @author with the name of the class author - (check at the end)
+* ~~in every class there will  be javadoc @author with the name of the class author~~
 * ~~every team member should work with different entities on different parts of the project; one creates implementation, second one creates tests~~
 * ~~use pull requests~~
 * must be able to be built using `mvn clean install`
