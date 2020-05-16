@@ -78,4 +78,6 @@
   * technologies used
   * team cooperation (who did what)
   * your feedback (what you liked and what you didn't in PA165, any content you think PA165 should cover)
+  * anything that you think should be considered worth bonus points, like some particular design, the way a feature was 
+    implemented, usage of a specific framework, etc...
 
